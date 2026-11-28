@@ -69,7 +69,7 @@ p {
 
 .quote-attribution {
     margin-top: 1rem;
-    font-family: "Newsreader", serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     font-size: 1rem;
     font-style: normal;
     font-weight: 400;

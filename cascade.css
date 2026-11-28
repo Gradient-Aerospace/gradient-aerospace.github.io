@@ -1,0 +1,118 @@
+/* Small landmarks and varied examples keep the long article easy to navigate. */
+.cascade-content p {
+    text-align: left;
+}
+
+.feature-heading {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    align-items: start;
+    column-gap: 0.85rem;
+}
+
+.section-icon {
+    font-family: "Material Symbols Outlined";
+    font-size: 2rem;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased;
+}
+
+.example-box {
+    margin: 1.5rem 0;
+    padding: 1.25rem 1.5rem;
+    background: var(--gold);
+}
+
+.example-box p:last-child {
+    margin-bottom: 0;
+}
+
+.code-example {
+    margin: 1.5rem 0;
+    padding: 1.25rem 1.5rem;
+    background: #252525;
+    color: #f5f5f5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    tab-size: 4;
+}
+
+.code-example code {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+}
+
+.fitting-diagram {
+    margin: 1.75rem 0;
+}
+
+.fitting-diagram figcaption {
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.fitting-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 2rem;
+    list-style-type: none;
+}
+
+.fitting-steps li {
+    position: relative;
+    padding-top: 0.75rem;
+    border-top: 3px solid var(--gold);
+}
+
+.fitting-steps li:not(:last-child)::after {
+    content: "→";
+    position: absolute;
+    right: -1.5rem;
+    top: 0.65rem;
+    color: var(--gold);
+    font-size: 1.25rem;
+}
+
+.fitting-steps strong,
+.fitting-steps span {
+    display: block;
+}
+
+.fitting-steps span {
+    margin-top: 0.25rem;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    .feature-heading {
+        column-gap: 0.65rem;
+    }
+
+    .example-box,
+    .code-example {
+        padding: 1rem 1.25rem;
+    }
+
+    .fitting-steps {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 2rem;
+    }
+
+    .fitting-steps li:not(:last-child)::after {
+        content: "↓";
+        top: auto;
+        right: 0;
+        bottom: -1.85rem;
+        left: 0;
+        text-align: center;
+    }
+}
