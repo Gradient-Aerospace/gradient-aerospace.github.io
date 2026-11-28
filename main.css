@@ -50,6 +50,10 @@
     color: inherit;
 }
 
+.callout a[href^="mailto:"]::after {
+    background: currentColor;
+}
+
 @media (min-width: 640px) {
     .home-heading {
         display: grid;
