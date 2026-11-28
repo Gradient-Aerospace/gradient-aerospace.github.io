@@ -5,7 +5,7 @@
 }
 
 .opening {
-    background: var(--gold);
+    background: var(--amber);
     padding: clamp(32px, 7vw, 80px) 0 3rem;
 }
 
@@ -37,7 +37,7 @@
 
 .callout {
     padding: clamp(1.25rem, 4vw, 3rem);
-    background: var(--gold);
+    background: var(--amber);
 }
 
 .callout .link-arrow {

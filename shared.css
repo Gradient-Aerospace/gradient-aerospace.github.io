@@ -5,7 +5,7 @@
 }
 
 :root {
-    --gold: #e1af09;
+    --amber: #e1af09;
 }
 
 body {
@@ -95,7 +95,7 @@ p {
     top: calc(0.825em - 0.25rem);
     width: 0.5rem;
     height: 0.5rem;
-    background: var(--gold);
+    background: var(--amber);
 }
 
 .bullet-list li:last-child {
@@ -164,7 +164,7 @@ a:hover {
 }
 
 .link-arrow {
-    color: var(--gold);
+    color: var(--amber);
 }
 
 a:focus-visible {
