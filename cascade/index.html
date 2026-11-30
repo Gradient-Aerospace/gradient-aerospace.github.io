@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cascade | Gradient Aerospace</title>
+    <meta name="description" content="Cascade is Gradient Aerospace’s modular modeling and simulation library for aerospace vehicle engineering, analysis, and Monte Carlo simulation.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Newsreader:ital,wght@1,300&amp;display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&amp;icon_names=blur_on,brick,hub,memory,science,smart_toy,terminal&amp;display=block" rel="stylesheet">
+
+    <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon.png?v=amber">
+    <link href="/shared.css" rel="stylesheet" type="text/css">
+    <link href="/main.css" rel="stylesheet" type="text/css">
+    <link href="/cascade.css" rel="stylesheet" type="text/css">
+
+</head>
+<body>
+
+    <main>
+
+        <header class="opening page-opening">
+            <div class="page">
+                <a href="/" class="site-name">Gradient Aerospace</a>
+                <h1>Cascade</h1>
+                <h2>A Modeling and Simulation System for Aerospace Vehicle Engineering</h2>
+                <blockquote class="quote">
+                    <p>“When I was developing the GNC system at Zipline and the simulation system at Muon Space, this is the core I wish I had had underneath everything. It’s the architecture I wanted, the features I wanted, and the kind of thing that makes it easy for others to get involved with modeling and simulation. Sure, experts can use this, but more importantly, teams can use this, and even other individuals who just need to play with a simulation idea for a while can step right into it and be effective. I set out to make Cascade because the typical way of doing simulation feels like a cage. I want to free people from those cages. I want them to soar.”</p>
+                    <footer class="quote-attribution">Tucker McClure, Founder of Gradient Aerospace</footer>
+                </blockquote>
+            </div>
+        </header>
+
+        <div class="page content cascade-content">
+
+            <section class="article-section" aria-labelledby="overview">
+                <h2 id="overview">Cascade is…</h2>
+                <ul class="bullet-list" role="list">
+                    <li>A set of models</li>
+                    <li>A formalized analysis system</li>
+                    <li>A parallelized Monte Carlo system</li>
+                    <li>A set of example projects</li>
+                </ul>
+                <p>It’s how we do our work internally, part of all of our deliverables, and a stand-alone product for those looking to try this out themselves.</p>
+            </section>
+
+
+            <section class="article-section" aria-labelledby="modular">
+                <h2 id="modular" class="feature-heading"><span class="section-icon" aria-hidden="true">brick</span><span>It’s modular.</span></h2>
+                <p>You can swap high-fidelity and low-fidelity components. You can build up a complex sensor error path from standard components. You can add multiple vehicles to the same simulation, all properly experiencing different locations in the same evolving environment.</p>
+                <p>You can start with a quick prototype, add on fidelity as the design evolves, build variations, use it to fit real sensors and actuators, and run it in parallel inside your performance optimization loop. It will still be with you — and every bit as powerful — when you’re debugging your operational aircraft in the field.</p>
+            </section>
+
+            <section class="article-section" aria-labelledby="extensible">
+                <h2 id="extensible" class="feature-heading"><span class="section-icon" aria-hidden="true">hub</span><span>It’s extensible.</span></h2>
+                <p>You add functionality <em>on top of</em> Cascade; you don’t need to modify its source code. You can make new models that use, and are used by, other Cascade models.</p>
+            </section>
+
+            <section class="article-section" aria-labelledby="stochastic">
+                <h2 id="stochastic" class="feature-heading"><span class="section-icon" aria-hidden="true">blur_on</span><span>It handles stochastic behavior beautifully.</span></h2>
+                <p>Almost any parameter can be a distribution instead of a value, without requiring any changes to any code. And then you can run a Monte Carlo suite and automatically get statistical interpretations of your key performance metrics.</p>
+            </section>
+
+            <section class="article-section" aria-labelledby="interfaces">
+                <h2 id="interfaces" class="feature-heading"><span class="section-icon" aria-hidden="true">memory</span><span>It connects to software and hardware.</span></h2>
+                <p>Because it’s modular, switching to software-in-the-loop or hardware-in-the-loop is often a one-line substitution.</p>
+                <aside class="example-box" aria-label="Software-in-the-loop example">
+                    <p>“Run my normal figure-8 scenario, but use the software-in-the-loop model instead of the native controller. Store the outputs in the <code>figure-8-sitl</code> directory.”</p>
+                </aside>
+            </section>
+
+            <section class="article-section" aria-labelledby="beyond-vehicles">
+                <h2 id="beyond-vehicles" class="feature-heading"><span class="section-icon" aria-hidden="true">science</span><span>It’s not just a vehicle sim.</span></h2>
+                <p>You can simulate any combination of the models: one vehicle, multiple vehicles, or <em>no</em> vehicles — just individual vehicle components.</p>
+                <aside class="example-box" aria-label="Benchtop model-fitting example">
+                    <p>E.g., you can build a model of your benchtop setup, then run a sim with the same inputs as your unit under test, and compare results. Then, wrap that whole thing in an optimizer that adjusts the model parameters to match the bench results. <em>This is a powerful way to fit models.</em></p>
+                </aside>
+            </section>
+
+            <!-- <section class="article-section" aria-labelledby="code-and-text">
+                <h2 id="code-and-text">It’s just code and text files.</h2>
+                <p>There are no weird model formats. It’s just code and text. Everything merges cleanly and works great for team sizes from small to large.</p>
+                <p>Further, since it’s “just code”, it’s easy to interface with other systems. Does a model need to talk to C++? Just call <code>ccall</code>. Send some TCP/IP? Just <code>connect</code> and <code>write</code>.</p>
+            </section> -->
+
+            <section class="article-section" aria-labelledby="inputs-and-outputs">
+                <h2 id="inputs-and-outputs" class="feature-heading"><span class="section-icon" aria-hidden="true">terminal</span><span>It’s for experts and light users.</span></h2>
+                <p>Cascade is both for expert users and folks who don’t even want to touch code. Essentially all models can be configured with simple YAML files and simulated with a one-liner from the command line, with a portable output file (HDF5) that can be loaded in Python, MATLAB, C++, etc., plus automatic renderings of all plots and animations — a staggering amount of power for a one-liner.</p>
+                <pre class="code-example" aria-label="Command-line example"><code>cmd&gt; julia --project=. run.jl figure-8.yaml my_outputs/</code></pre>
+                <p>Expert users who work in Julia will appreciate the ability to run simulations as a regular function call with native inputs and outputs. Running a sim isn’t special; it feels like any other code.</p>
+                <pre class="code-example" aria-label="Julia verification example"><code>case = VerificationCase(...)
+options = VerificationCaseOptions(...)
+results = verify(case, options)</code></pre>
+            </section>
+
+            <!-- <section class="article-section" aria-labelledby="packages">
+                <h2 id="packages">It’s actually many smaller packages.</h2>
+                <p>Clean, clear interfaces tame the potential explosion of complexity, even as the possibilities grow.</p>
+            </section> -->
+
+            <section class="article-section" aria-labelledby="agents">
+                <h2 id="agents" class="feature-heading"><span class="section-icon" aria-hidden="true">smart_toy</span><span>It’s great for AI agents.</span></h2>
+                <p>AI agents learn the right patterns from our examples and API. Cascade’s modular approach means agents can piece together a vehicle model from trusted components for emergent behavior you can rely on, all without any new code to review.</p>
+            </section>
+
+            <footer class="callout">
+                <p>Cascade is written in Julia and builds on the open-source <a href="https://www.gradient.team/SystemsOfSystems.jl/">SystemsOfSystems.jl</a> simulation engine, as well as a variety of other open-source libraries maintained by Gradient Aerospace.</p>
+                <p>We license the source code. Customers can read, fork, and modify it for their in-house projects.</p>
+                <div class="contact-link">
+                    <a href="mailto:hi@gradient.team" aria-label="Contact us for a demo by email">Contact us for a demo.</a>
+                </div>
+            </footer>
+
+            <footer class="page-footer">
+                <nav class="page-links" aria-label="Explore Gradient Aerospace">
+                    <a href="/">Home <span class="link-arrow" aria-hidden="true">→</span></a>
+                    <a href="/about/">About Us <span class="link-arrow" aria-hidden="true">→</span></a>
+                    <a href="mailto:hi@gradient.team" aria-label="Contact by email">Contact</a>
+                </nav>
+            </footer>
+
+            <footer class="copyright-notice">
+                <span>Copyright 2026 Gradient Aerospace, LLC</span>
+                <img src="/img/logo.png?v=final" alt="" width="1301" height="866">
+            </footer>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

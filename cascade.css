@@ -1,0 +1,62 @@
+/* Small landmarks and varied examples keep the long article easy to navigate. */
+.cascade-content p {
+    text-align: left;
+}
+
+.feature-heading {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    align-items: start;
+    column-gap: 0.85rem;
+}
+
+.section-icon {
+    font-family: "Material Symbols Outlined";
+    font-size: 2rem;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased;
+}
+
+.example-box {
+    margin: 1.5rem 0;
+    padding: 1.25rem 1.5rem;
+    background: var(--amber);
+}
+
+.example-box p:last-child {
+    margin-bottom: 0;
+}
+
+.code-example {
+    margin: 1.5rem 0;
+    padding: 1.25rem 1.5rem;
+    background: #2b2a24;
+    color: #f5f5f5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    tab-size: 4;
+}
+
+.code-example code {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .feature-heading {
+        column-gap: 0.65rem;
+    }
+
+    .example-box,
+    .code-example {
+        padding: 1rem 1.25rem;
+    }
+}
